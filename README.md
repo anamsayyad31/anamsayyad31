@@ -48,6 +48,13 @@
 
 🔹 Business Intelligence & Data Analytics
 
+🗄️ SQL Development & Analytics Lab
+
+* Built a comprehensive PostgreSQL laboratory featuring structured database schemas, CRUD operations, advanced window functions, conditional aggregations, and temporal logic.
+* Included database backups, multi-table schema architectures (Shopping Mall, Student Enrollments, Sakila DVD Rental), bulk data ingestion strategies (`\copy`), and Python database connectivity scripts.
+* Engineered multi-table analytical query suites leveraging `JOIN`s, complex window functions (`RANK()`, `DENSE_RANK()`), `CASE` statements, and date/time arithmetic for business reporting.
+* [View Repository](https://github.com/anamsayyad31/SQL)
+  
 📊 Sales & Profit Analysis Dashboard
 - Created a multi-page interactive Power BI dashboard to evaluate overall sales performance, revenue trends, and profitability across product categories.
 - Conducted customer demographic segmentation to highlight high-value customer purchasing behaviors.
